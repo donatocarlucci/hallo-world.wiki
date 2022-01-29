@@ -1,1 +1,1 @@
-Welcome to the hallo-world wiki!
+Welcome to the focussetter.net wiki!
